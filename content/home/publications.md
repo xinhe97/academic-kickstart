@@ -103,7 +103,7 @@ Quickly discover relevant content by [filtering publications]({{< ref "/publicat
 
 ### Working Paper:
   - [Which Volatility-Managed Portfolio? Evidence from International Stock Markets](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3071233)
-    - with Jingyu He and Zeyu Huang
+    - with Jingyu He and Zeyu Huang (Dec. 2026)
     - [Slides](https://www.xinhesean.com/files/paper/slides_vmp.pdf).
   - [Cost-Aware Generative Portfolios](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682583)
     - with Lin William Cong, Jingyu He, Feng Ye (Oct 2026)
