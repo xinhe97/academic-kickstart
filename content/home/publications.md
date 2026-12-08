@@ -102,6 +102,10 @@ Quickly discover relevant content by [filtering publications]({{< ref "/publicat
 ### [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3071233)
 
 ### Working Paper:
+  - [Cost-Aware Generative Portfolios](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682583)
+    - with Lin William Cong, Jingyu He, Feng Ye (Oct 2026)
+    - Submitted.
+    - [Slides](https://www.xinhesean.com/files/paper/slides25.pdf).
   - [The Out-of-Sample Value of Cross-Market Information in Corporate Bond and Equity Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7339338)
     - with Xinlei Hao, Junbo Wang, Yuanzhi Wang (August 2026)
     - Submitted.
@@ -110,7 +114,3 @@ Quickly discover relevant content by [filtering publications]({{< ref "/publicat
     - **Journal of Econometrics**, Revise \& Resubmit.
     - INQUIRE Europe Research Grant Award 2025.
     - Best Paper Award, SYSU Conference on Big Data, AI, and FinTech 2025.
-  - [Cost-Aware Generative Portfolios](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3071233)
-    - with Lin William Cong, Jingyu He, Feng Ye (Oct 2026)
-    - Submitted.
-    - [Paper](https://www.xinhesean.com/files/paper/paper25.pdf), [Online Supplement Material](https://www.xinhesean.com/files/paper/ijoc-supplyment-3.pdf), [Slides](https://www.xinhesean.com/files/paper/slides25.pdf).
