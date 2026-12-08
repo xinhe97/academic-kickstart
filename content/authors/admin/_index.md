@@ -97,7 +97,6 @@ Xin has received several honors for his research, including awards from INQUIRE 
 
 - We are organizing **2026 USTC Frontiers in Finance Conference** [Call For Paper](https://ffcconf.org) July 1st.
 - We are organizing **2026 ABFER-JFDS Conference on AI for Finance** [Call For Paper](https://ai4f2026.com/#/home) August 18th.
-- The paper *"The Out-of-Sample Value of Cross-Market Information in Corporate Bond and Equity Markets"* is scheduled to present at Wolfe Research 2nd Annual Asia Quantitative and Macro Investment Conference, Tsinghua PBCSF, AsianFA 2026 (Seoul), CES China Annual Conference 2026 (Chengdu), The 6th Greater China Area Finance Conference 2026 (Xiamen), Hong Kong Conference on Fintech and AI in Finance 2026, and SMLE Annual Conference: Machine Learning in Economics 2026 (Beijing).
 - Research Students: 
 Actively hiring research students interested in Quantitative Investment, 
 with background from FIN/MATH/ORMS/STAT. 
